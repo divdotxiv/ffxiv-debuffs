@@ -1,0 +1,2 @@
+# ffxiv-debuffs
+debuff repository
